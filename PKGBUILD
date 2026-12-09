@@ -1,7 +1,7 @@
 # Maintainer: Evan Greenup <evan_greenup@protonmail.com>
 _name=ghcup-hs
 pkgname=hx-${_name}
-pkgver=0.2.6.2
+pkgver=0.2.7.0
 pkgrel=1
 license=("LGPL-3.0-only")
 arch=('x86_64')
@@ -11,9 +11,9 @@ makedepends=(stack cabal-install git)
 provides=("ghc" "stack" "cabal-install" "haskell-language-server")
 conflicts=("ghc" "stack" "cabal-install" "haskell-language-server" "ghcup-hs-bin")
 replaces=("ghcup-hs")
-source=("${pkgname}-${pkgver}.tar.gz::https://github.com/haskell/ghcup-hs/archive/refs/tags/v${pkgver}.tar.gz"
+source=("${pkgname}-${pkgver}.tar.gz::https://codeberg.org/haskell/ghcup-hs/archive/v${pkgver}.tar.gz"
         "ghcup_entry_proxy.py")
-sha256sums=('a8b4657d235bb14fb8c4ed33cc3059297fbbb2dd98e239f4629c1ed1632041ed'
+sha256sums=('d91962da8bbb3f056272bdeac276815c340b2346273278103e2b6ed4c203df1f'
             '9e440ce518a46d9d1b42617dd45fd8fc557e66a64fd49929694fdf7336a78263')
 _resolver="lts-24.37"
 prepare() {
