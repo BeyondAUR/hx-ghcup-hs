@@ -21,13 +21,13 @@ prepare() {
 }
 
 build() {
-  cd "${srcdir}/${_name}-${pkgver}"
+  cd "${srcdir}/${_name}"
 
   stack build --resolver=$_resolver ghcup:exe:ghcup
 }
 
 package() {
-  cd "${srcdir}/${_name}-${pkgver}"
+  cd "${srcdir}/${_name}"
   mkdir -m755 -p "${pkgdir}/usr/bin/"
   install -m755 "$(stack path --resolver=${_resolver} --local-install-root)/bin/ghcup" "${pkgdir}/usr/bin/ghcup"
   chmod 755 "${pkgdir}/usr/bin/ghcup"
